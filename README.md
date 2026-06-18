@@ -1,0 +1,1 @@
+# Solidity-Liquidity-Pool\n\n## Overview\nEnterprise-grade liquidity pool implementation in Solidity.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/Solidity-Liquidity-Pool.git\ncd Solidity-Liquidity-Pool\n# Build instructions depend on the language\n```\n
